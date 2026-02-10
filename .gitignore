@@ -1,0 +1,10 @@
+# APIキーを置く.envファイルは無視
+.env
+
+# ログやキャッシュ
+*.log
+*.tmp
+
+# IDEやエディタの設定
+.vscode/
+.idea/

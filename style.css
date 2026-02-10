@@ -1,0 +1,106 @@
+body {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 12px;
+    font-family: sans-serif;
+    background: #f7f7f7;
+}
+
+/* 見出し */
+h1, h2 {
+    text-align: center;
+}
+
+/* 入力欄 */
+input[type="text"],
+textarea {
+  width: 100%;
+  box-sizing: border-box;
+  font-size: 16px;  /* スマホで拡大されない */
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+/* ボタン */
+button {
+    font-size: 16px;
+    padding: 8px 14px;
+    border: none;
+    border-radius: 4px;
+    background: #4a90e2;
+    color: #fff;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #357abd;
+}
+
+/* エラー  */
+.error {
+    color: #d00;
+    text-align: center;
+}
+
+#posts-container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px;
+}
+
+/* 投稿 */
+.post {
+  max-width: 60%;
+  padding: 10px 15px;
+  border-radius: 15px;
+  position: relative;
+  word-wrap: break-word;
+}
+
+/* 投稿者名 */
+.post strong {
+    display: block;
+    margin-bottom: 4px;
+}
+
+/* 投稿日時 */
+.post small{
+    display: block;
+    font-size: 0.7em;
+    margin-bottom: 5px;
+    color: #666;
+}
+
+/* コメント */
+.post p {
+    margin-top: 8px;
+    white-space: pre-wrap;
+}
+
+.post.user {
+    background-color: #419df3;
+    color: white;
+    align-self: flex-end;
+    margin-left:auto;
+}
+
+.post.ai {
+    background-color: #e5e5ea;
+    color: black;
+    align-self: flex-start;
+    margin-right: auto;
+}
+
+@keyframes dots{
+    0% { content: ''; }
+    33% { content: '.'; }
+    66% { content: '..'; }
+    100% { content: '...'; }
+}
+
+#ai-typing p::after {
+    content: '';
+    animation: dots 1.5s infinite;
+}

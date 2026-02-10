@@ -1,0 +1,20 @@
+index.php (ブラウザ)          サーバー (PHP)
+--------------------          -----------------
+ユーザーがページを開く
+      |
+      | <script>fetchPosts()</script>
+      v
+  fetch('get_posts.php') -----> get_posts.php
+                                 |
+                                 | DBに問い合わせ
+                                 v
+                            posts配列取得
+                                 |
+                                 | JSON化
+                                 v
+  <------------------------ JSONを返す
+      |
+      v
+postsContainerにHTMLを追加
+
+JS → fetch → PHP → JSON → JS という流れでリアルタイム表示
